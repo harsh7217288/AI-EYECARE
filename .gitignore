@@ -10,4 +10,4 @@ coverage/
 public/mediapipe/
 
 # User accounts and health data
-data/
+/data/
