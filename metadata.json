@@ -1,0 +1,6 @@
+{
+  "name": "EyeCare AI",
+  "description": "AI-assisted eye screening, symptom triage, and care-navigation platform designed for calm, trustworthy mobile-first patient guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
